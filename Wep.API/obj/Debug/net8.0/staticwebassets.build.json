@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ZNAPvEoOqJ4ee95z5GFjDDhrKdY7ZwpWXO8MflDZMkI=",
+  "Source": "Wep.API",
+  "BasePath": "_content/Wep.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
